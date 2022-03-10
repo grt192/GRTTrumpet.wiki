@@ -1,3 +1,7 @@
-## Welcome to the GRTTrumpet wiki! This is the place where we'll record all Controls-related trumpet things.
+## Welcome to the GRTTrumpet wiki! 
+
+In this wiki, you'll be able to find information on the Controls side of the Trumpet project.
+
+### Overview
 
 
