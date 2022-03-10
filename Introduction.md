@@ -2,6 +2,10 @@
 
 In this wiki, you'll be able to find information on the Controls side of the Trumpet project.
 
-### Overview
+### Overview of Pages
+* Wiring 
+* Code
+* Troubleshooting
+
 
 
