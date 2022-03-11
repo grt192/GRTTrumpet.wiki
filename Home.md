@@ -12,7 +12,7 @@ Welcome to the GRTTrumpet wiki! This wiki and repository has all the Controls in
 * 3 10k OHM [Resistors](https://www.amazon.com/Projects-100EP51210K0-10k-Resistors-Pack/dp/B0185FIOTA/ref=sr_1_3?keywords=10k+ohm+resistor&qid=1646957207&sprefix=10k+ohm+%2Caps%2C163&sr=8-3)
 * 1 [DB9 Male Solder Cups Connectors](https://www.amazon.com/dp/B01HM5KCV2?psc=1&ref=ppx_yo2_dt_b_product_details)
 * 1 [DB9 Breakout Connector](https://www.amazon.com/Breakout-Connector-BIFALE-Solderless-Adapters/dp/B08P77JSYF/)
-*1 [DB9  Serial Cable](https://www.amazon.com/StarTech-com-Black-Straight-Through-Serial/dp/B00A6GIUZA/ref=sr_1_3?crid=2JKN9ZIPUBC5L&keywords=DB9%2Bwire%2Bmale%2Bto%2Bfemale&qid=1646958028&s=electronics&sprefix=db9%2Bwire%2Bmale%2Bto%2Bfemal%2Celectronics%2C183&sr=1-3&th=1)
+* 1 [DB9  Serial Cable](https://www.amazon.com/StarTech-com-Black-Straight-Through-Serial/dp/B00A6GIUZA/ref=sr_1_3?crid=2JKN9ZIPUBC5L&keywords=DB9%2Bwire%2Bmale%2Bto%2Bfemale&qid=1646958028&s=electronics&sprefix=db9%2Bwire%2Bmale%2Bto%2Bfemal%2Celectronics%2C183&sr=1-3&th=1)
 * adapter link pls put here
 
 
