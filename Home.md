@@ -15,7 +15,10 @@ Welcome to the GRTTrumpet wiki! This wiki and repository has all the Controls in
 * 1 [DB9  Serial Cable](https://www.amazon.com/StarTech-com-Black-Straight-Through-Serial/dp/B00A6GIUZA/ref=sr_1_3?crid=2JKN9ZIPUBC5L&keywords=DB9%2Bwire%2Bmale%2Bto%2Bfemale&qid=1646958028&s=electronics&sprefix=db9%2Bwire%2Bmale%2Bto%2Bfemal%2Celectronics%2C183&sr=1-3&th=1)
 * [6V 2A Adpater](https://www.amazon.com/6V-Power-Supply-COOLM-Transformer/dp/B08BBYYYBN/?th=1)
 
-[Here's](https://docs.google.com/document/d/1JulcyXmiBkq4BZtr9hYZTpu32nDrO3Ta1boob-LCsjE/edit) the wiring diagram of the whole soldering PCB with the Arduino Uno
+[Here's](https://docs.google.com/document/d/1JulcyXmiBkq4BZtr9hYZTpu32nDrO3Ta1boob-LCsjE/edit) the link to the wiring diagram of the whole soldering PCB with the Arduino Uno, Servos and switches
 
+![Screen Shot 2022-03-10 at 5 19 29 PM](https://user-images.githubusercontent.com/77364997/157783276-3209506c-b60a-4d83-bfde-ffab3d65f14d.png)
+
+The diagram below shows the DB9 Connecter Wiring
 ![Screen Shot 2022-03-10 at 5 09 55 PM](https://user-images.githubusercontent.com/77364997/157782395-95c0aaa0-cc49-4fb7-ba67-7e057d30f70d.png)
 
