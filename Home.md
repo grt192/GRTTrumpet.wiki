@@ -1,4 +1,4 @@
-Welcome to the GRTTrumpet wiki! This wiki and repository has all the Controls info for the Trumpet Project.
+Welcome to the GRTTrumpet wiki! This wiki and repository has all the Controls info for the Trumpet Project. If you have any questions, feel free to contact me at @aditimjain12@gmail.com.
 
 ## Wiring
 
