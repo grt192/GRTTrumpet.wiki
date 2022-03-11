@@ -21,6 +21,6 @@ Below, is the wiring diagram of the Arduino Uno, Servos and Button Switches. [Th
 
 ![Screen Shot 2022-03-10 at 5 19 29 PM](https://user-images.githubusercontent.com/77364997/157783276-3209506c-b60a-4d83-bfde-ffab3d65f14d.png)
 
-The diagram below shows the DB9 Connecter Wiring
+The diagram below shows the DB9 Connecter Wiring.
 ![Screen Shot 2022-03-10 at 5 09 55 PM](https://user-images.githubusercontent.com/77364997/157782395-95c0aaa0-cc49-4fb7-ba67-7e057d30f70d.png)
 
