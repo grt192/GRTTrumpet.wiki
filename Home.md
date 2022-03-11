@@ -1,6 +1,19 @@
 Welcome to the GRTTrumpet wiki! This wiki and repository has all the Controls info for the Trumpet Project.
 
 ## Wiring
-[Here's](https://docs.google.com/document/d/1JulcyXmiBkq4BZtr9hYZTpu32nDrO3Ta1boob-LCsjE/edit) the wiring diagram we used.
+
+### Components
+* 1 Arduino Uno
+* 3 [120 degree Servos](https://www.amazon.com/PDI-6208MG-Precision-Digital-Standard-Crawler/dp/B07PSKZ7V9/) (PDI-6208MG)
+* 3 Buttons (generic)
+* 22AWG wire (Red, Black, Purple)
+* 3 [Double-Sided Solderable PCB Boards](https://www.amazon.com/uxcell-Universal-Printed-Circuit-Soldering/dp/B07FK6QYFK/ref=sr_1_3?crid=2WPR9GT6RKTLS&keywords=pcb%2Bprinted%2Bcircuit%2Bsolderable%2Bcircuit%2Bboard&qid=1646957024&s=hi&sprefix=pcb%2Bprinted%2Bcircut%2Bsolderable%2Bcircuit%2Bboar%2Ctools%2C162&sr=1-3&th=1) (we did not order these, but these are the link to them)
+* 1 [Power Jack Adapter(to leads)](https://www.amazon.com/Power-Connector-Female-Adapter-Camera/dp/B07C61434H/ref=sr_1_3?keywords=barrel+jack+to+lead&qid=1646957136&sr=8-3)
+* 3 10k OHM [Resistors](https://www.amazon.com/Projects-100EP51210K0-10k-Resistors-Pack/dp/B0185FIOTA/ref=sr_1_3?keywords=10k+ohm+resistor&qid=1646957207&sprefix=10k+ohm+%2Caps%2C163&sr=8-3)
+* 1 [DB9 Male Solder Cups Connectors](https://www.amazon.com/dp/B01HM5KCV2?psc=1&ref=ppx_yo2_dt_b_product_details)
+* 1 [DB9 Breakout Connector](https://www.amazon.com/Breakout-Connector-BIFALE-Solderless-Adapters/dp/B08P77JSYF/)
+
+
+[Here's](https://docs.google.com/document/d/1JulcyXmiBkq4BZtr9hYZTpu32nDrO3Ta1boob-LCsjE/edit) the wiring diagram of the whole soldering PCB with the Arduino Uno
 
 
