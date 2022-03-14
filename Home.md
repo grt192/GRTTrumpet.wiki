@@ -26,6 +26,7 @@ The diagram below shows the DB9 Connecter Wiring.
 
 ### Wiring Photos/Notes
 
+
 ## Software
 
 ## Troubleshooting
