@@ -25,6 +25,7 @@ The diagram below shows the DB9 Connecter Wiring.
 ![Screen Shot 2022-03-10 at 5 09 55 PM](https://user-images.githubusercontent.com/77364997/157782395-95c0aaa0-cc49-4fb7-ba67-7e057d30f70d.png)
 
 ### Wiring Photos/Notes
+![Screen Shot 2022-03-15 at 5 15 06 PM](https://user-images.githubusercontent.com/77364997/158492605-b2d1aca0-f132-485a-a7a1-497686ca6470.png)
 
 
 ## Software
