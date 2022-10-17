@@ -17,18 +17,14 @@ Welcome to the GRTTrumpet wiki! This wiki and repository has all the Controls in
 
 ### Wiring Diagrams 
 
-Below, is the wiring diagram of the Arduino Uno, Servos, and Button Switches. [This](https://docs.google.com/document/d/1JulcyXmiBkq4BZtr9hYZTpu32nDrO3Ta1boob-LCsjE/edit) is the link to view the most updated verison.
+Below, is the wiring diagram of the Arduino Uno, Servos, and Button Switches. This is the link to view the most updated version.
 
 ![Screen Shot 2022-03-10 at 5 19 29 PM](https://user-images.githubusercontent.com/77364997/157783276-3209506c-b60a-4d83-bfde-ffab3d65f14d.png)
 
-The diagram below shows the DB9 Connecter Wiring.
+The diagram below shows the DB9 Connector Wiring.
 ![Screen Shot 2022-03-10 at 5 09 55 PM](https://user-images.githubusercontent.com/77364997/157782395-95c0aaa0-cc49-4fb7-ba67-7e057d30f70d.png)
 
 ### Wiring Photos/Notes
 ![Screen Shot 2022-03-15 at 5 15 06 PM](https://user-images.githubusercontent.com/77364997/158492605-b2d1aca0-f132-485a-a7a1-497686ca6470.png)
 
-
-## Software
-
-## Troubleshooting
 
